@@ -1,0 +1,1359 @@
+01-12-2026-14-17
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=12, out_features=12, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=12, out_features=6, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 11 / 100
+Batch size: 64
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cuda
+Time taken: 33.40879511833191
+=====
+01-12-2026-14-18
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=12, out_features=12, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=12, out_features=6, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 11 / 100
+Batch size: 128
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cuda
+Time taken: 37.16469645500183
+=====
+01-12-2026-14-35
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=12, out_features=12, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=12, out_features=6, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 21 / 100
+Batch size: 64
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cuda
+Total time: 64.1400876045227
+Avg epoch time: 3.0542898859296526
+=====
+01-12-2026-15-01
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=12, out_features=12, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=12, out_features=6, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 21 / 100
+Batch size: 64
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cuda
+Total time: 64.1400876045227
+Avg epoch time: 3.0542898859296526
+=====
+01-12-2026-15-03
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=12, out_features=12, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=12, out_features=6, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 21 / 100
+Batch size: 64
+Optimizer: SGD (
+Parameter Group 0
+    dampening: 0
+    differentiable: False
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    momentum: 0
+    nesterov: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cuda
+Total time: 77.96599078178406
+Avg epoch time: 3.712666227704003
+=====
+01-12-2026-15-22
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=12, out_features=12, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=12, out_features=6, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 20 / 100
+Batch size: 64
+Optimizer: SGD (
+Parameter Group 0
+    dampening: 0
+    differentiable: False
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    momentum: 0
+    nesterov: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cuda
+Total time: 63.96331739425659
+Avg epoch time: 3.1981658697128297
+=====
+01-12-2026-15-35
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=12, out_features=12, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=12, out_features=6, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 21 / 100
+Batch size: 64
+Optimizer: SGD (
+Parameter Group 0
+    dampening: 0
+    differentiable: False
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    momentum: 0
+    nesterov: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cpu
+Total time: 24.0153169631958
+Avg epoch time: 1.143586522056943
+=====
+01-12-2026-15-35
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=12, out_features=12, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=12, out_features=6, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 21 / 100
+Batch size: 64
+Optimizer: SGD (
+Parameter Group 0
+    dampening: 0
+    differentiable: False
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    momentum: 0
+    nesterov: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cpu
+Total time: 24.0153169631958
+Avg epoch time: 1.143586522056943
+=====
+01-12-2026-15-36
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=12, out_features=12, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=12, out_features=6, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 21 / 100
+Batch size: 64
+Optimizer: SGD (
+Parameter Group 0
+    dampening: 0
+    differentiable: False
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    momentum: 0
+    nesterov: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cpu
+Total time: 24.664567470550537
+Avg epoch time: 1.174503212883359
+=====
+01-12-2026-15-37
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=12, out_features=12, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=12, out_features=6, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 33 / 100
+Batch size: 64
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cpu
+Total time: 42.61673545837402
+Avg epoch time: 1.291416226011334
+=====
+01-12-2026-15-40
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=12, out_features=12, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=12, out_features=6, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 25 / 100
+Batch size: 64
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cuda
+Total time: 104.18375062942505
+Avg epoch time: 4.167350025177002
+=====
+01-12-2026-15-40
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=12, out_features=12, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=12, out_features=6, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 25 / 100
+Batch size: 64
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cuda
+Total time: 104.18375062942505
+Avg epoch time: 4.167350025177002
+=====
+01-12-2026-15-41
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=12, out_features=12, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=12, out_features=6, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 25 / 100
+Batch size: 64
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cuda
+Total time: 104.18375062942505
+Avg epoch time: 4.167350025177002
+=====
+01-12-2026-15-41
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=12, out_features=12, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=12, out_features=6, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 25 / 100
+Batch size: 64
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cuda
+Total time: 104.18375062942505
+Avg epoch time: 4.167350025177002
+=====
+01-12-2026-15-42
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=12, out_features=12, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=12, out_features=6, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 25 / 100
+Batch size: 64
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cuda
+Total time: 104.18375062942505
+Avg epoch time: 4.167350025177002
+=====
+01-12-2026-15-42
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=12, out_features=12, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=12, out_features=6, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 25 / 100
+Batch size: 64
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cuda
+Total time: 104.18375062942505
+Avg epoch time: 4.167350025177002
+=====
+01-12-2026-15-43
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=12, out_features=12, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=12, out_features=6, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 25 / 100
+Batch size: 64
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cuda
+Total time: 104.18375062942505
+Avg epoch time: 4.167350025177002
+=====
+01-12-2026-15-47
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=12, out_features=12, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=12, out_features=6, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 25 / 100
+Batch size: 64
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cuda
+Total time: 104.18375062942505
+Avg epoch time: 4.167350025177002
+=====
+01-12-2026-15-56
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=12, out_features=12, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=12, out_features=6, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 11 / 100
+Batch size: 64
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cuda
+Total time: 46.07962393760681
+Avg epoch time: 4.189056721600619
+=====
+01-12-2026-16-04
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=12, out_features=12, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=12, out_features=6, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 50
+Batch size: 64
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cpu
+Total time: 67.13919067382812
+Avg epoch time: 1.3427838134765624
+=====
+01-12-2026-16-08
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=12, out_features=12, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=12, out_features=6, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 50
+Batch size: 256
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cpu
+Total time: 44.57204532623291
+Avg epoch time: 0.8914409065246582
+=====
+01-12-2026-16-12
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=12, out_features=6, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 50
+Batch size: 256
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cpu
+Total time: 42.72005820274353
+Avg epoch time: 0.8544011640548707
+=====
+01-12-2026-16-14
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=12, out_features=6, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 50
+Batch size: 256
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cpu
+Total time: 42.72005820274353
+Avg epoch time: 0.8544011640548707
+=====
+01-12-2026-16-16
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=12, out_features=6, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 12 / 50
+Batch size: 256
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cpu
+Total time: 10.952250242233276
+Avg epoch time: 0.9126875201861063
+=====
+01-12-2026-16-31
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=12, out_features=6, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 50
+Batch size: 256
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cpu
+Total time: 47.04263949394226
+Avg epoch time: 0.9408527898788452
+=====
+01-12-2026-16-34
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=12, out_features=6, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 50
+Batch size: 256
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cpu
+Total time: 46.97081661224365
+Avg epoch time: 0.9394163322448731
+=====
+01-12-2026-16-35
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=12, out_features=12, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=12, out_features=6, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 50
+Batch size: 256
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cpu
+Total time: 52.86773109436035
+Avg epoch time: 1.057354621887207
+=====
+01-12-2026-16-51
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=12, out_features=12, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=12, out_features=6, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 100
+Batch size: 64
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cpu
+Total time: 131.31009483337402
+Avg epoch time: 1.3131009483337401
+=====
+02-12-2026-09-06
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=12, out_features=12, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=12, out_features=6, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 50
+Batch size: 256
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cpu
+Total time: 37.07296824455261
+Avg epoch time: 0.7414593648910522
+=====
+02-12-2026-09-15
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=12, out_features=12, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=12, out_features=6, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 50
+Batch size: 256
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cpu
+Total time: 31.626370191574097
+Avg epoch time: 0.632527403831482
+=====
+02-12-2026-09-55
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=12, out_features=12, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=12, out_features=6, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 50
+Batch size: 256
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cpu
+Total time: 47.394097089767456
+Avg epoch time: 0.9478819417953491
+Accuracy: 86.5%
+Avg loss: 0.408457
+=====
+02-12-2026-10-16
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=11, out_features=12, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=12, out_features=6, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 50
+Batch size: 256
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.1
+    maximize: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cpu
+=====
+02-12-2026-10-17
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=11, out_features=12, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=12, out_features=6, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 50
+Batch size: 256
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.1
+    maximize: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cpu
+Total time: 35.27550029754639
+Avg epoch time: 0.7055100059509277
+Accuracy: 68.1%
+Avg loss: 0.801499
+ROC AUC: 0.799698
+=====
+02-12-2026-10-18
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=11, out_features=12, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=12, out_features=6, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 50
+Batch size: 64
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cpu
+Total time: 56.62549114227295
+Avg epoch time: 1.132509822845459
+Accuracy: 61.7%
+Avg loss: 0.906442
+ROC AUC: 0.784195
+F1: 0.487805
+=====
+02-12-2026-10-21
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=11, out_features=12, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=12, out_features=6, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 50
+Batch size: 64
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cpu
+Total time: 62.37437725067139
+Avg epoch time: 1.2474875450134277
+Accuracy: 62.9%
+Avg loss: 0.939336
+ROC AUC: 0.832827
+F1: 0.533333
+=====
+02-12-2026-13-56
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=11, out_features=12, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=12, out_features=6, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 50
+Batch size: 64
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cpu
+Total time: 101.2210624217987
+Avg epoch time: 2.0244212484359743
+Accuracy: 63.9%
+Avg loss: 0.946960
+ROC AUC: 0.700608
+F1: 0.521739
+=====
+03-12-2026-09-04
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=11, out_features=12, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=12, out_features=6, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 100
+Batch size: 64
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cpu
+Total time: 127.55243253707886
+Avg epoch time: 1.2755243253707886
+Accuracy: 66.0%
+Avg loss: 0.940461
+ROC AUC: 0.760976
+F1: 0.565217
+=====
+03-12-2026-09-07
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=11, out_features=12, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=12, out_features=1, bias=True)
+  )
+)
+Epoches: 100
+Batch size: 64
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cpu
+Total time: 132.95368099212646
+Avg epoch time: 1.3295368099212646
+Accuracy: 63.2%
+Avg loss: 0.954511
+ROC AUC: 0.693009
+F1: 0.500000
+=====
+03-12-2026-09-18
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=11, out_features=12, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=12, out_features=6, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 100
+Batch size: 64
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cpu
+Total time: 135.63521099090576
+Avg epoch time: 1.3563521099090576
+Accuracy: 63.2%
+Avg loss: 0.940576
+ROC AUC: 0.666667
+F1: 0.538462
+=====
+03-12-2026-09-23
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=11, out_features=12, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=12, out_features=12, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=12, out_features=1, bias=True)
+  )
+)
+Epoches: 100
+Batch size: 64
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cpu
+Total time: 123.30381298065186
+Avg epoch time: 1.2330381298065185
+Accuracy: 63.4%
+Avg loss: 0.952694
+ROC AUC: 0.732143
+F1: 0.560000
+=====
+03-12-2026-09-29
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=11, out_features=12, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=12, out_features=12, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=12, out_features=6, bias=True)
+    (5): ReLU()
+    (6): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 100
+Batch size: 64
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cpu
+Total time: 137.0047767162323
+Avg epoch time: 1.370047767162323
+Accuracy: 64.1%
+Avg loss: 0.950461
+ROC AUC: 0.675134
+F1: 0.468085
+=====
+03-12-2026-10-07
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=11, out_features=12, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=12, out_features=12, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=12, out_features=6, bias=True)
+    (5): ReLU()
+    (6): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 100
+Batch size: 64
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cpu
+Total time: 126.28931617736816
+Avg epoch time: 1.2628931617736816
+Accuracy: 63.5%
+Avg loss: 0.894032
+ROC AUC: 0.751603
+F1: 0.458333
+Shifted treshold: 0.75
+=====
+03-12-2026-10-59
+Model: NeuralNetwork(
+  (stack): Sequential(
+    (0): Linear(in_features=11, out_features=12, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=12, out_features=12, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=12, out_features=6, bias=True)
+    (5): ReLU()
+    (6): Linear(in_features=6, out_features=1, bias=True)
+  )
+)
+Epoches: 100
+Batch size: 64
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.001
+    maximize: False
+    weight_decay: 0.0001
+)
+Loss function: BCEWithLogitsLoss()
+Device: cpu
+Total time: 120.6697142124176
+Avg epoch time: 1.2066971421241761
+Accuracy: 73.0%
+Avg loss: 0.530237
+ROC AUC: 0.710594
+F1: 0.250000
+=====
